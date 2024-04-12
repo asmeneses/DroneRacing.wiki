@@ -1,1 +1,1 @@
-Welcome to the DroneRacing wiki!
+# [Documento de arquitectura](documento-arquitectura)
