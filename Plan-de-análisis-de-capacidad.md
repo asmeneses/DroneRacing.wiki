@@ -30,9 +30,7 @@ Se listan las pruebas de rendimiento que se van a ejecutar:
 Dados necesarios para ejecutar la prueba. Ejemplo: Cuentas de usuario, datos de entrada (asociados a un componente específico) y bases de datos de prueba.
 
 ## Iteraciones
-Recordemos que una prueba es un experimento, y para garantizar que los resultados de un experimento son confiables debemos iterar (repetir) el escenario de pruebas varias veces antes de aceptar los resultados del experimento y obtener las conclusiones. Mientras más iteraciones del escenario de pruebas son realizadas, más confianza se puede tener en los resultados. Los escenarios de pruebas se repiten normalmente de 5 a 10 veces con el propósito de garantizar confiabilidad de los datos recolectados y poder identificar los datos atípicos. Para un análisis rápido que brinde una visión muy general del sistema se sugiere un mínimo de 3 iteraciones.
-
-Nota: Si usa datos reales, recuerde anonimizar la información para garantizar la protección de datos personales.
+Se realizarán al menos 5 iteraciones de cada escenario de prueba para garantizar la fiabilidad de los resultados.
 
 ## Configuración del sistema
 Información técnica asociada con:
