@@ -1,14 +1,12 @@
 ## Objetivo
-#Evaluar la capacidad actual: Determinar la capacidad de los recursos en la nube utilizados actualmente y su eficiencia en relación con las demandas del sistema.
-
-#Prever la escalabilidad: Identificar cómo el sistema en la nube manejará el crecimiento futuro del tráfico o la carga de trabajo.
-
-#Identificar cuellos de botella: Identificar posibles puntos de estrangulamiento en el sistema que podrían limitar su rendimiento en el futuro.
-
-#Optimizar recursos: Identificar recursos subutilizados o mal configurados y proponer soluciones para optimizar su uso.
+Evaluar la capacidad máxima, rendimiento y escalabilidad del sistema de backend REST + procesamiento asíncrono desarrollado para la aplicación de la Drone Racing. Se busca determinar la cantidad de usuarios concurrentes que puede soportar el sistema, su capacidad de respuesta bajo cargas crecientes, su resistencia a situaciones de estrés y su capacidad para escalar ante un aumento en la demanda.
 
 ## Objetivos específicos
-Se enumeran los objetivos específicos asociados a cada una de las métricas que se desean evaluar en el plan de pruebas.
+* Diseñar escenarios de prueba para medir la capacidad máxima del sistema.
+* Evaluar la capacidad máxima del sistema para manejar un número específico de usuarios concurrentes.
+* Determinar la respuesta del sistema bajo distintos niveles de carga, desde niveles normales hasta niveles esperados en momentos de alta demanda.
+* Evaluar la capacidad de recuperación del sistema frente a situaciones de estrés, como picos repentinos de carga.
+* Probar la capacidad de escalabilidad del sistema para responder a un crecimiento futuro en la demanda de servicios.
 
 ## Descripción general
 Una breve descripción que proporciona contexto para la evaluación y medición de cada una de las métricas seleccionadas. En general debe incluir una descripción de alto nivel de las funcionalidades que se van a probar bajo una carga simulada y el por qué se seleccionó dicha carga.
