@@ -8,6 +8,15 @@ Se quiere es crear una plataforma web para la International FPV Drone Racing Lea
 
 # 2. Requerimientos
 
+| Id   | Nombre                                            | Resumen |
+|------|---------------------------------------------------|---------|
+| HU01 | Registro de usuarios | Como piloto usuario de la aplicación, quiero poder registrarme a la aplicación para poder tener acceso a los servicios que presta. Al hacer el registro dado que el sistema opera normalmente, quiero que mi registro sea confirmado, esto debe suceder el 100% de las veces. |
+| HU02 | Inicio de sesión usuarios​ | Como piloto usuario de la aplicación, quiero poder iniciar sesión en la aplicación para poder realizar las actividades que requiera dentro de la plataforma. Al iniciar sesión, dado que el sistema opera normalmente, quiero que la sesión este cargada en menos de 2 segundos. |
+| HU03 | Presentación de videos | Como piloto usuario de la aplicación, quiero poder cargar mis videos de las carreras de drones en la plataforma para poder tenerlo en la plataforma y que sea visible para las personas que votan. Al iniciar subir un video, dado que el sistema opera normalmente, quiero que el video se suba en máximo 20 segundos a la plataforma.​ |
+| HU04 | Ajuste de videos | Como usuario de la aplicación, quiero que cada video que suba sea recortado a una duración máxima de 20 segundos y tener una relación de aspecto de 16:9 y que al inicio y al finalizar salga el logo de International FPV Drone Racing League (IDRL). Al modificarse el video. dado que el sistema opera normalmente, quiero que este quede completamente modificado en menos de 30 segundos. |
+| HU05 | Votación pública​ | Como usuario visitante, quiero poder votar por mis video favoritos en la aplicación para darle mi voto a los videos que sean de mi preferencia. Al votar por un video, dado que el sistema opera normalmente, quiero que mi voto se vea reflejado en menos de 2 segundos. |
+| HU06 | Tabla de posiciones | Como usuario, quiero poder ver la tabla de posiciones de los videos más votados, esto para saber que videos tienes más apoyo y podrían ser premiados. Al haber cambios en la tabla de posiciones, dado que el sistema opera normalmente, quiero que esta se actualice y se refleje el cambio en menos de 0.5 segundos.​ |
+
 # 3. Planificación
 
 # 4. Visión de Arquitectura
