@@ -14,13 +14,9 @@ Se simularán distintos escenarios de carga que reflejen situaciones reales de u
 ## Tipos de pruebas a realizar
 Se listan las pruebas de rendimiento que se van a ejecutar con un su respectivo objetivo. Como lo son:
 
-Pruebas de capacidad: Determina el número de usuarios o de transacciones concurrentes que soporta un componente o un sistema.
-Pruebas de carga: Determinar la capacidad de un sistema o de un componente para responder a niveles crecientes de carga, realizas y esperados.
-Pruebas de estrés: Determinar la capacidad de un sistema ante una carga máxima (que está más allá de los límites previstos). No solo evalúa la disponibilidad en procesamiento, sino la de otros componentes, como la red.
-Prueba de escalabilidad: Pruebas centradas en la capacidad de un sistema o de un componente para responder a requerimientos futuros (normalmente asociados al crecimiento del servicio).
-Prueba de picos de estrés: Determina si un sistema o un componente responde a un pico de carga repentino y retorna exitosamente a su estado estable cuando el pico pasa.
-Prueba de concurrencia: Se centran en evaluar el impacto de la concurrencia en una operación o componente específico del sistema, ejemplo: el impacto sobre el componente de autenticación.
-Criterios de aceptación. Deben establecerse los criterios de aceptación para todas las medidas pertinentes y relacionarlo con los objetivos generales de la prueba, los SLA's y los valores de la línea base.
+* Pruebas de capacidad
+* Pruebas de carga
+* Pruebas de estrés
 
 ## Datos de prueba
 Dados necesarios para ejecutar la prueba. Ejemplo: Cuentas de usuario, datos de entrada (asociados a un componente específico) y bases de datos de prueba.
