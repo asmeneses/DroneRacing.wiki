@@ -39,7 +39,7 @@ Se realizarán al menos 5 iteraciones de cada escenario de prueba para garantiza
 * Sistemas externos: No se requieren sistemas externos.
 
 ## Herramientas para la prueba
-
+* Apache JMeter (versión 5.4.1): Una herramienta de carga y rendimiento de código abierto que puede simular diferentes tipos de carga de usuarios y medir el rendimiento del servidor.
 * Locust (versión 1.5.3): Una herramienta de pruebas de carga de código abierto que permite escribir escenarios de prueba en Python y simular el comportamiento de usuarios para medir el rendimiento del sistema.
 
 ## Métricas
