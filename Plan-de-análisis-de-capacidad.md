@@ -42,7 +42,8 @@ Sistemas de terceros o externos requeridos (Ejemplo: la conexión con un sistema
 Nota: Recuerde que se utiliza un ambiente de prueba separado del ambiente de producción, pero este debe reflejar las características del sistema real para que el plan de pruebas brinde información acertada y relevante.
 
 ## Herramientas para la prueba
-Software (es importante especificar la versión para entender las limitaciones del mismo) que se utiliza para crear los escenarios de prueba, la ejecución, el seguimiento y la generación de reportes. Ejemplo: AB, JMeter, entre otras.
+
+* Locust (versión 1.5.3): Una herramienta de pruebas de carga de código abierto que permite escribir escenarios de prueba en Python y simular el comportamiento de usuarios para medir el rendimiento del sistema.
 
 ## Métricas
 
