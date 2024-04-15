@@ -12,11 +12,19 @@ Evaluar la capacidad máxima, rendimiento y escalabilidad del sistema de backend
 Se simularán distintos escenarios de carga que reflejen situaciones reales de uso de la plataforma Drone Racing, como el registro de nuevos usuarios, la carga y edición de videos, y la votación pública de videos. Estos escenarios se diseñarán para probar la capacidad de respuesta del sistema bajo diferentes niveles de demanda.
 
 ## Tipos de pruebas a realizar
-Se listan las pruebas de rendimiento que se van a ejecutar con un su respectivo objetivo. Como lo son:
+Se listan las pruebas de rendimiento que se van a ejecutar:
 
 * Pruebas de capacidad
 * Pruebas de carga
 * Pruebas de estrés
+* Pruebas de escalabilidad
+* Pruebas de picos de estrés
+
+## Criterios de aceptación
+* Tiempo de respuesta promedio no debe exceder los 3 segundos bajo carga normal.
+* El sistema debe ser capaz de manejar al menos 1000 usuarios concurrentes sin degradación significativa del rendimiento.
+* El sistema debe recuperarse y mantener una disponibilidad del 95% durante picos de estrés.
+* La escalabilidad del sistema debe permitir un aumento lineal en la capacidad con el agregado de recursos adicionales.
 
 ## Datos de prueba
 Dados necesarios para ejecutar la prueba. Ejemplo: Cuentas de usuario, datos de entrada (asociados a un componente específico) y bases de datos de prueba.
