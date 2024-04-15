@@ -20,7 +20,7 @@ Se quiere es crear una plataforma web para la International FPV Drone Racing Lea
 # 4. Visión de Arquitectura
 
 ## Diagrama Funcional
-![image](https://github.com/asmeneses/DroneRacing/assets/98101876/bb043e36-0123-4fea-bd58-b6ef67dac3eb)
+![image](https://github.com/asmeneses/DroneRacing/assets/142367201/fcd52020-0090-40fe-b670-ea11fd370eef)
 
 ## Diagrama de despliegue
 ![image](https://github.com/asmeneses/DroneRacing/assets/142367201/461d6ebd-3603-418c-88f8-3a9e5d4c0cce)
