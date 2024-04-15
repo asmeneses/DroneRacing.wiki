@@ -1,5 +1,11 @@
 ## Objetivo
-Describe los objetivos, estrategias y métodos para la prueba. Están diseñados de tal forma que la respuesta pueda ser medible en lo relacionado con el desempeño de la aplicación o de un sistema.
+#Evaluar la capacidad actual: Determinar la capacidad de los recursos en la nube utilizados actualmente y su eficiencia en relación con las demandas del sistema.
+
+#Prever la escalabilidad: Identificar cómo el sistema en la nube manejará el crecimiento futuro del tráfico o la carga de trabajo.
+
+#Identificar cuellos de botella: Identificar posibles puntos de estrangulamiento en el sistema que podrían limitar su rendimiento en el futuro.
+
+#Optimizar recursos: Identificar recursos subutilizados o mal configurados y proponer soluciones para optimizar su uso.
 
 ## Objetivos específicos
 Se enumeran los objetivos específicos asociados a cada una de las métricas que se desean evaluar en el plan de pruebas.
