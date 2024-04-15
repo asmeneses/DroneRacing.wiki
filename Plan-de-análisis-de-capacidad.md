@@ -27,7 +27,20 @@ Se listan las pruebas de rendimiento que se van a ejecutar:
 * La escalabilidad del sistema debe permitir un aumento lineal en la capacidad con el agregado de recursos adicionales.
 
 ## Datos de prueba
-Dados necesarios para ejecutar la prueba. Ejemplo: Cuentas de usuario, datos de entrada (asociados a un componente específico) y bases de datos de prueba.
+
+Para ejecutar la prueba de capacidad, se necesitan varios datos para configurar y realizar la prueba de manera efectiva. Aquí los datos necesarios:
+
+* Cuentas de usuario de prueba: Se requieren cuentas de usuario simuladas o de prueba que representen diferentes roles de usuario dentro del sistema. Estas cuentas pueden incluir credenciales de inicio de sesión y permisos de acceso asociados.
+
+* Datos de entrada y carga: Se necesitan datos de entrada simulados que reflejen el comportamiento típico de los usuarios en el sistema. Estos datos pueden estar asociados a componentes específicos del sistema, como formularios web, servicios API o interfaces de usuario.
+
+* Configuraciones del entorno de prueba: Es necesario tener información sobre la configuración del entorno de prueba, que incluye detalles como la infraestructura de la nube utilizada, la configuración de red, la configuración de seguridad y cualquier otra configuración relevante que afecte el comportamiento del sistema durante las pruebas.
+
+* Parámetros de prueba: Se requieren parámetros de prueba específicos para definir los escenarios de prueba, como el número de usuarios virtuales, la intensidad de la carga de trabajo, la duración de la prueba y cualquier otro parámetro de configuración relevante.
+
+* Datos de la aplicación: Se necesitan datos de la aplicación, como configuraciones de aplicación, archivos de configuración, archivos de registro y cualquier otra información relevante para configurar correctamente la aplicación para las pruebas de capacidad.
+
+* Herramientas de monitoreo y seguimiento: Es importante contar con herramientas de monitoreo y seguimiento para recopilar datos en tiempo real sobre el rendimiento del sistema durante las pruebas. Estos datos pueden incluir métricas como el tiempo de respuesta del servidor, la utilización de recursos, la tasa de errores y otros indicadores clave de rendimiento.
 
 ## Iteraciones
 Se realizarán al menos 5 iteraciones de cada escenario de prueba para garantizar la fiabilidad de los resultados.
