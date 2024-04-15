@@ -49,9 +49,9 @@ Software (es importante especificar la versión para entender las limitaciones d
 ## Métricas
 
 ### Medición:
-Tiempo de respuesta del servidor: El tiempo que tarda el servidor en responder a una solicitud.
-Utilización de recursos: Porcentaje de recursos de CPU, memoria y almacenamiento utilizados.
-Ancho de banda: La cantidad de datos transferidos entre el cliente y el servidor por unidad de tiempo.
+* Tiempo de respuesta del servidor: El tiempo que tarda el servidor en responder a una solicitud.
+* Utilización de recursos: Porcentaje de recursos de CPU, memoria y almacenamiento utilizados.
+* Ancho de banda: La cantidad de datos transferidos entre el cliente y el servidor por unidad de tiempo.
 ### Métricas:
 Tiempo de respuesta: Tiempo mínimo, máximo y promedio de respuesta del servidor.
 Tasa de errores: Número de solicitudes fallidas o errores del servidor por unidad de tiempo.
