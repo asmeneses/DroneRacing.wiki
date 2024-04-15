@@ -27,7 +27,7 @@ Se listan las pruebas de rendimiento que se van a ejecutar:
 * La escalabilidad del sistema debe permitir un aumento lineal en la capacidad con el agregado de recursos adicionales.
 
 ## Datos de prueba
-Se pretende utilizar cuentas de usuarios de prueba, datos de entrada simulados para la carga y edición de videos, y una base de datos de prueba con datos ficticios.
+Dados necesarios para ejecutar la prueba. Ejemplo: Cuentas de usuario, datos de entrada (asociados a un componente específico) y bases de datos de prueba.
 
 ## Iteraciones
 Recordemos que una prueba es un experimento, y para garantizar que los resultados de un experimento son confiables debemos iterar (repetir) el escenario de pruebas varias veces antes de aceptar los resultados del experimento y obtener las conclusiones. Mientras más iteraciones del escenario de pruebas son realizadas, más confianza se puede tener en los resultados. Los escenarios de pruebas se repiten normalmente de 5 a 10 veces con el propósito de garantizar confiabilidad de los datos recolectados y poder identificar los datos atípicos. Para un análisis rápido que brinde una visión muy general del sistema se sugiere un mínimo de 3 iteraciones.
@@ -53,14 +53,14 @@ Software (es importante especificar la versión para entender las limitaciones d
 * Utilización de recursos: Porcentaje de recursos de CPU, memoria y almacenamiento utilizados.
 * Ancho de banda: La cantidad de datos transferidos entre el cliente y el servidor por unidad de tiempo.
 ### Métricas:
-Tiempo de respuesta: Tiempo mínimo, máximo y promedio de respuesta del servidor.
-Tasa de errores: Número de solicitudes fallidas o errores del servidor por unidad de tiempo.
-Escalabilidad: Capacidad del sistema para manejar un aumento en la carga de trabajo sin degradación significativa del rendimiento.
-Disponibilidad: Porcentaje de tiempo en el que el sistema está disponible y operativo.
-Elasticidad: Tiempo necesario para escalar recursos en respuesta a cambios en la carga de trabajo.
+* Tiempo de respuesta: Tiempo mínimo, máximo y promedio de respuesta del servidor.
+* Tasa de errores: Número de solicitudes fallidas o errores del servidor por unidad de tiempo.
+* Escalabilidad: Capacidad del sistema para manejar un aumento en la carga de trabajo sin degradación significativa del rendimiento.
+* Disponibilidad: Porcentaje de tiempo en el que el sistema está disponible y operativo.
+* Elasticidad: Tiempo necesario para escalar recursos en respuesta a cambios en la carga de trabajo.
 ### Riesgos y Limitaciones:
-Complejidad del entorno de prueba: La replicación exacta del entorno de producción puede ser difícil, lo que puede afectar la precisión de las pruebas.
-Costo: Las pruebas de capacidad a gran escala pueden requerir recursos significativos en términos de infraestructura y tiempo, lo que puede ser costoso.
-Escenario de carga realista: Es crucial diseñar escenarios de carga que reflejen de manera precisa el comportamiento esperado del sistema en producción.
-Variabilidad del tráfico: El tráfico real puede variar en términos de intensidad y patrón, lo que puede afectar la validez de las pruebas.
+* Complejidad del entorno de prueba: La replicación exacta del entorno de producción puede ser difícil, lo que puede afectar la precisión de las pruebas.
+* Costo: Las pruebas de capacidad a gran escala pueden requerir recursos significativos en términos de infraestructura y tiempo, lo que puede ser costoso.
+* Escenario de carga realista: Es crucial diseñar escenarios de carga que reflejen de manera precisa el comportamiento esperado del sistema en producción.
+* Variabilidad del tráfico: El tráfico real puede variar en términos de intensidad y patrón, lo que puede afectar la validez de las pruebas.
 Al considerar estas mediciones, métricas y riesgos, puedes diseñar un plan de pruebas de capacidad más efectivo y comprender mejor el rendimiento y la capacidad del desarrollo en la nube.
