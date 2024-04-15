@@ -9,7 +9,7 @@ Evaluar la capacidad máxima, rendimiento y escalabilidad del sistema de backend
 * Probar la capacidad de escalabilidad del sistema para responder a un crecimiento futuro en la demanda de servicios.
 
 ## Descripción general
-Una breve descripción que proporciona contexto para la evaluación y medición de cada una de las métricas seleccionadas. En general debe incluir una descripción de alto nivel de las funcionalidades que se van a probar bajo una carga simulada y el por qué se seleccionó dicha carga.
+Se simularán distintos escenarios de carga que reflejen situaciones reales de uso de la plataforma Drone Racing, como el registro de nuevos usuarios, la carga y edición de videos, y la votación pública de videos. Estos escenarios se diseñarán para probar la capacidad de respuesta del sistema bajo diferentes niveles de demanda.
 
 ## Tipos de pruebas a realizar
 Se listan las pruebas de rendimiento que se van a ejecutar con un su respectivo objetivo. Como lo son:
