@@ -33,13 +33,10 @@ Dados necesarios para ejecutar la prueba. Ejemplo: Cuentas de usuario, datos de 
 Se realizarán al menos 5 iteraciones de cada escenario de prueba para garantizar la fiabilidad de los resultados.
 
 ## Configuración del sistema
-Información técnica asociada con:
-
-La descripción de la arquitectura del sistema (a nivel de aplicación y a nivel de infraestructura).
-Detalles específicos de la infraestructura (Ejemplo: CPU, Memoria, Almacenamiento).
-Detalles específicos del software (Ejemplo: Sistema Operativo, versiones del software de soporte).
-Sistemas de terceros o externos requeridos (Ejemplo: la conexión con un sistema de correo electrónico en la nube).
-Nota: Recuerde que se utiliza un ambiente de prueba separado del ambiente de producción, pero este debe reflejar las características del sistema real para que el plan de pruebas brinde información acertada y relevante.
+* Arquitectura: Microservicios con contenedores Docker.
+* Infraestructura: Máquina virtual con 2 vCPU, 2 GiB RAM y 20 GiB de almacenamiento.
+* Software: Ubuntu Server, Python, Flask, Celery, Redis, PostgreSQL.
+* Sistemas externos: No se requieren sistemas externos.
 
 ## Herramientas para la prueba
 
