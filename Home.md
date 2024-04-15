@@ -1,3 +1,3 @@
 # [Documento de arquitectura](documento-arquitectura)
 
-# [Plan de pruebas](plan-de-pruebas)
+# [Plan de análisis de capacidad](plan-de-analisis-de-capacidad)
