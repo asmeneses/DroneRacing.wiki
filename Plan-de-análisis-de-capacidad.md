@@ -39,8 +39,20 @@ Nota: Recuerde que se utiliza un ambiente de prueba separado del ambiente de pro
 Software (es importante especificar la versión para entender las limitaciones del mismo) que se utiliza para crear los escenarios de prueba, la ejecución, el seguimiento y la generación de reportes. Ejemplo: AB, JMeter, entre otras.
 
 ## Métricas
-Identificar las mediciones y métricas que son relevantes para alcanzar los objetivos de la prueba. Ejemplo:
 
-Medición: Respuestas HTTP por segundo.
-Métricas: Respuestas por segundo, tiempo mínimo, tiempo máximo, tiempo promedio, respuesta por códigos HTTP.
-Riesgos. Destacar que no se va a medir en el plan de pruebas o qué limitaciones se tienen para considerarlas como parte del análisis.
+# Medición:
+Tiempo de respuesta del servidor: El tiempo que tarda el servidor en responder a una solicitud.
+Utilización de recursos: Porcentaje de recursos de CPU, memoria y almacenamiento utilizados.
+Ancho de banda: La cantidad de datos transferidos entre el cliente y el servidor por unidad de tiempo.
+# Métricas:
+Tiempo de respuesta: Tiempo mínimo, máximo y promedio de respuesta del servidor.
+Tasa de errores: Número de solicitudes fallidas o errores del servidor por unidad de tiempo.
+Escalabilidad: Capacidad del sistema para manejar un aumento en la carga de trabajo sin degradación significativa del rendimiento.
+Disponibilidad: Porcentaje de tiempo en el que el sistema está disponible y operativo.
+Elasticidad: Tiempo necesario para escalar recursos en respuesta a cambios en la carga de trabajo.
+# Riesgos y Limitaciones:
+Complejidad del entorno de prueba: La replicación exacta del entorno de producción puede ser difícil, lo que puede afectar la precisión de las pruebas.
+Costo: Las pruebas de capacidad a gran escala pueden requerir recursos significativos en términos de infraestructura y tiempo, lo que puede ser costoso.
+Escenario de carga realista: Es crucial diseñar escenarios de carga que reflejen de manera precisa el comportamiento esperado del sistema en producción.
+Variabilidad del tráfico: El tráfico real puede variar en términos de intensidad y patrón, lo que puede afectar la validez de las pruebas.
+Al considerar estas mediciones, métricas y riesgos, puedes diseñar un plan de pruebas de capacidad más efectivo y comprender mejor el rendimiento y la capacidad del desarrollo en la nube.
