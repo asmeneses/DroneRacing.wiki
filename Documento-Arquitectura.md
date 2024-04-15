@@ -17,6 +17,8 @@ Se quiere es crear una plataforma web para la International FPV Drone Racing Lea
 | HU05 | Votación pública​ | Como usuario visitante, quiero poder votar por mis video favoritos en la aplicación para darle mi voto a los videos que sean de mi preferencia. Al votar por un video, dado que el sistema opera normalmente, quiero que mi voto se vea reflejado en menos de 2 segundos. |
 | HU06 | Tabla de posiciones | Como usuario, quiero poder ver la tabla de posiciones de los videos más votados, esto para saber que videos tienes más apoyo y podrían ser premiados. Al haber cambios en la tabla de posiciones, dado que el sistema opera normalmente, quiero que esta se actualice y se refleje el cambio en menos de 0.5 segundos.​ |
 
-# 3. Planificación
-
 # 4. Visión de Arquitectura
+
+## Diagrama de contexto
+
+## Diagrama de despliegue
