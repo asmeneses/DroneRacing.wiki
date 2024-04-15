@@ -40,17 +40,17 @@ Software (es importante especificar la versión para entender las limitaciones d
 
 ## Métricas
 
-# Medición:
+### Medición:
 Tiempo de respuesta del servidor: El tiempo que tarda el servidor en responder a una solicitud.
 Utilización de recursos: Porcentaje de recursos de CPU, memoria y almacenamiento utilizados.
 Ancho de banda: La cantidad de datos transferidos entre el cliente y el servidor por unidad de tiempo.
-# Métricas:
+### Métricas:
 Tiempo de respuesta: Tiempo mínimo, máximo y promedio de respuesta del servidor.
 Tasa de errores: Número de solicitudes fallidas o errores del servidor por unidad de tiempo.
 Escalabilidad: Capacidad del sistema para manejar un aumento en la carga de trabajo sin degradación significativa del rendimiento.
 Disponibilidad: Porcentaje de tiempo en el que el sistema está disponible y operativo.
 Elasticidad: Tiempo necesario para escalar recursos en respuesta a cambios en la carga de trabajo.
-# Riesgos y Limitaciones:
+### Riesgos y Limitaciones:
 Complejidad del entorno de prueba: La replicación exacta del entorno de producción puede ser difícil, lo que puede afectar la precisión de las pruebas.
 Costo: Las pruebas de capacidad a gran escala pueden requerir recursos significativos en términos de infraestructura y tiempo, lo que puede ser costoso.
 Escenario de carga realista: Es crucial diseñar escenarios de carga que reflejen de manera precisa el comportamiento esperado del sistema en producción.
