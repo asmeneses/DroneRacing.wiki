@@ -73,3 +73,5 @@ Se realizarán al menos 5 iteraciones de cada escenario de prueba para garantiza
 * Escenario de carga realista: Es crucial diseñar escenarios de carga que reflejen de manera precisa el comportamiento esperado del sistema en producción.
 * Variabilidad del tráfico: El tráfico real puede variar en términos de intensidad y patrón, lo que puede afectar la validez de las pruebas.
 Al considerar estas mediciones, métricas y riesgos, puedes diseñar un plan de pruebas de capacidad más efectivo y comprender mejor el rendimiento y la capacidad del desarrollo en la nube.
+
+## Pruebas con Jmeter
