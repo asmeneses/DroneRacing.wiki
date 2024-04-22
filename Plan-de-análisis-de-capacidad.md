@@ -75,3 +75,6 @@ Se realizarán al menos 5 iteraciones de cada escenario de prueba para garantiza
 Al considerar estas mediciones, métricas y riesgos, puedes diseñar un plan de pruebas de capacidad más efectivo y comprender mejor el rendimiento y la capacidad del desarrollo en la nube.
 
 ## Pruebas con Jmeter
+Al momento de ejecutar las pruebas con Jmeter tuvimos inconveniente al tratar de Ingresar el Token generado, lo cual nos generó un error al momento hacer el request e intentar conectar al endpoint como se observa en la imagen de abajo.
+![image](https://github.com/asmeneses/DroneRacing/assets/142367201/013768bc-f89e-4066-8858-25921b01f8e2)
+Nuestro propósito es dar solución a dicho error en el transcurso de la semana 4 para poder culminar el proceso y documentación de las pruebas de estrés a ejecutar para el análisis de capacidad.
