@@ -77,14 +77,21 @@ Al considerar estas mediciones, métricas y riesgos, puedes diseñar un plan de 
 ## Pruebas con Jmeter
 
 En la ejecución de las pruebas realizadas con Jmeter se ejecutaron varias pruebas de estrés para validar el funcionamiento de la aplicación en condiciones de alta demanda.
-Se realizaron diferentes configuraciones pero finalmente se utilizó la configuración en Jmeter como se muestra en la imagen a continuación:.
+Se realizaron diferentes configuraciones pero finalmente se utilizó la configuración en Jmeter como se muestra en la imagen a continuación:
+
 ![image](https://github.com/asmeneses/DroneRacing/assets/142367201/07b77856-5746-439e-b7f0-7762a01dbf7c)
 ![image](https://github.com/asmeneses/DroneRacing/assets/142367201/b5d3f300-088a-4256-a512-376c879b7ebe)
+
 Se utilizaron 10 solicitudes para enviar cada segundo, ya que al aumentar el numero de solicitudes no se alcanzaban a procesar y la mayoría o en muchas ocasiones todas las solicitudes fallaban, esta configuración se puso a replicar diez veces, lo que nos dio un total de 100 solicitudes realizadas, donde configurando el balanceador de cargas para que distribuyera las solicitudes en base a la utilización de CPU no llego a utilizar otras instancias mientras que por el numero de solicitudes si se llegaron a tener las 3 instancias en uso.
+
 * La siguiente es una vista de árbol de los resultados obtenidos durante la ejecución de la prueba:
+
 ![image](https://github.com/asmeneses/DroneRacing/assets/142367201/f9daf4b6-321f-4e5b-9fa1-bbb7ead0fe20)
+
 La siguiente imagen nos muestra en la tabla generada por JMeter el reporte con los principales datos recolectados de la ejecución:
+
 ![image](https://github.com/asmeneses/DroneRacing/assets/142367201/6445b646-c272-419e-8a66-101382e50cfe)
+
 Donde se evidencia que en promedio el tiempo que se demoro cada request fue de 16s, pero tomando como referencia el tiempo de la media de solicitudes fueron 9.4s para cada request, y el porcentaje de solicitudes completadas con éxito fue del 79% lo cual no es cercano a lo que se espera pero este resultado se debe principalmente al tiempo que se demora el procesamiento del video dentro de la aplicación y entran a jugar variables como el tamaño y calidad del video y las características de la red.
 El hecho de que el tiempo de respuesta del 90% sea considerablemente mayor que el tiempo promedio sugiere que hay algunas solicitudes que tardan mucho más en completarse que otras. Esto podría deberse a problemas de rendimiento intermitentes o de ciertas operaciones que vienen encoladas y requieren un mayor tiempo de procesamiento al estar en uso creciente diferentes recursos del sistema.
 Es posible que se necesiten optimizaciones para mejorar el rendimiento del sistema bajo prueba. Esto podría incluir el aumento de los recursos de las instancias o del sistema, o la implementación de técnicas de almacenamiento en caché o de balanceo de carga mejorado.
