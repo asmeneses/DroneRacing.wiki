@@ -23,7 +23,7 @@ Se quiere es crear una plataforma web para la International FPV Drone Racing Lea
 ![image](https://github.com/asmeneses/DroneRacing/assets/98101876/784b5100-0822-4d88-983d-b4242c8bd609)
 
 ## Diagrama de despliegue
-![image](https://github.com/asmeneses/DroneRacing/assets/98101876/f81814bf-02fa-4370-80c9-e4d886cbd6d7)
+![image](https://github.com/asmeneses/DroneRacing/assets/98101876/d8ea67d5-902e-4b9f-bf4c-41af5ad1db95)
 
 ## Diagrama de Contexto
 ![image](https://github.com/asmeneses/DroneRacing/assets/98101876/9027e601-91cc-439a-ba99-a384bcb4509b)
