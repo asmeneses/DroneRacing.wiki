@@ -77,21 +77,35 @@ Al considerar estas mediciones, métricas y riesgos, puedes diseñar un plan de 
 ## Pruebas con Jmeter
 
 En la ejecución de las pruebas realizadas con Jmeter se ejecutaron varias pruebas de estrés para validar el funcionamiento de la aplicación en condiciones de alta demanda.
-Se realizaron diferentes configuraciones pero finalmente se utilizó la configuración en Jmeter como se muestra en la imagen a continuación:
+Se realizaron diferentes configuraciones y pruebas para validar cual era la configuración utilizada para utilizar la máxima capacidad de carga obteniendo un funcionamiento optimo de la aplicación. Finalmente se utilizó la configuración de las instancias en Google Cloud run con las siguientes características:
 
-![image](https://github.com/asmeneses/DroneRacing/assets/142367201/07b77856-5746-439e-b7f0-7762a01dbf7c)
-![image](https://github.com/asmeneses/DroneRacing/assets/142367201/b5d3f300-088a-4256-a512-376c879b7ebe)
+### API
+* 4GB RAM - 4 Nucleos
+* Escalamiento con un mínimo de 15 y con hasta 25 instancias VM
+* Cloud SQL para la base de datos
+* Health Checkpoint
 
-Se utilizaron 10 solicitudes para enviar cada segundo, ya que al aumentar el numero de solicitudes no se alcanzaban a procesar y la mayoría o en muchas ocasiones todas las solicitudes fallaban, esta configuración se puso a replicar diez veces, lo que nos dio un total de 100 solicitudes realizadas, donde configurando el balanceador de cargas para que distribuyera las solicitudes en base a la utilización de CPU no llego a utilizar otras instancias mientras que por el numero de solicitudes si se llegaron a tener las 3 instancias en uso.
+### Worker
+* 2GB RAM 2 Nucleos
+* Cloud SQL para la base de datos
+* Health Checkpoint
+
+Se corrieron 2 escenarios o pruebas diferentes, el **primer escenario** para evaluar el desempeño de la aplicación al enviar una gran cantidad de request de tipo GET para listar las tareas ya ejecutadas, teniendo la configuración de JMeter como se muestra en la siguiente imagen:
+
+![image](https://github.com/asmeneses/DroneRacing/assets/142367201/4b0172c1-199e-4b78-b01e-461292524524)
+![image](https://github.com/asmeneses/DroneRacing/assets/142367201/bb4922ef-623b-4b66-9692-9667d72a6ccb)
+
+Se utilizaron 1000 solicitudes para enviar en un lapso de 100 segundos, ya que al aumentar el numero de solicitudes no se alcanzaban a procesar y la mayoría o en muchas ocasiones todas las solicitudes fallaban debido a la sobrecarga de las instancias y empezaba a encolar las solicitudes hasta sobrecargarse y fallar, al aumentas la escalabilidad hasta 25 VM pudimos llegar a soportar esta cantidad de request ya que al tener un mínimo de 1 VM y máximo de 5, estas fallaban con menos de 300 request en el mismo tiempo de prueba.
 
 * La siguiente es una vista de árbol de los resultados obtenidos durante la ejecución de la prueba:
 
-![image](https://github.com/asmeneses/DroneRacing/assets/142367201/f9daf4b6-321f-4e5b-9fa1-bbb7ead0fe20)
+![image](https://github.com/asmeneses/DroneRacing/assets/142367201/4de59d35-486a-4b4a-a54c-8ec65112d351)
 
-La siguiente imagen nos muestra en la tabla generada por JMeter el reporte con los principales datos recolectados de la ejecución:
+* La siguiente imagen nos muestra en la tabla generada por JMeter el reporte con los principales datos recolectados de la ejecución:
 
-![image](https://github.com/asmeneses/DroneRacing/assets/142367201/6445b646-c272-419e-8a66-101382e50cfe)
+![image](https://github.com/asmeneses/DroneRacing/assets/142367201/3652ccec-dd50-4539-b2c5-26d3815f8f43)
 
-Donde se evidencia que en promedio el tiempo que se demoro cada request fue de 16s, pero tomando como referencia el tiempo de la media de solicitudes fueron 9.4s para cada request, y el porcentaje de solicitudes completadas con éxito fue del 79% lo cual no es cercano a lo que se espera pero este resultado se debe principalmente al tiempo que se demora el procesamiento del video dentro de la aplicación y entran a jugar variables como el tamaño y calidad del video y las características de la red.
-El hecho de que el tiempo de respuesta del 90% sea considerablemente mayor que el tiempo promedio sugiere que hay algunas solicitudes que tardan mucho más en completarse que otras. Esto podría deberse a problemas de rendimiento intermitentes o de ciertas operaciones que vienen encoladas y requieren un mayor tiempo de procesamiento al estar en uso creciente diferentes recursos del sistema.
-Es posible que se necesiten optimizaciones para mejorar el rendimiento del sistema bajo prueba. Esto podría incluir el aumento de los recursos de las instancias o del sistema, o la implementación de técnicas de almacenamiento en caché o de balanceo de carga mejorado.
+Donde se evidencia que en promedio el tiempo que se demoro cada request fue de 422ms, y el porcentaje de solicitudes completadas con éxito fue del 99,7% lo cual es un muy buen valor y esto fue gracias también a la escalabilidad que se estipulo en las instancias creadas de Google Cloud Run lo que permitieron mejorar la disponibilidad y por ende el desempeño de la aplicación ante este escenario de carga alta.
+Es posible que se necesiten optimizaciones dentro de la aplicación para mejorar el rendimiento del sistema bajo prueba y ahorrar un poco en el tema de procesamiento para que necesite menos recursos para su ejecución.
+
+[Video Prueba escenario 1](https://uniandes-miso.slack.com/files/U05BH7XKN4F/F0756F0PH6W/grabacio__n_de_pantalla_2024-05-26_a_la_s__6.10.01_p.m..mov)
