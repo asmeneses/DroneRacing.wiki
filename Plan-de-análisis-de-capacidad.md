@@ -108,4 +108,6 @@ Se utilizaron 1000 solicitudes para enviar en un lapso de 100 segundos, ya que a
 Donde se evidencia que en promedio el tiempo que se demoro cada request fue de 422ms, y el porcentaje de solicitudes completadas con éxito fue del 99,7% lo cual es un muy buen valor y esto fue gracias también a la escalabilidad que se estipulo en las instancias creadas de Google Cloud Run lo que permitieron mejorar la disponibilidad y por ende el desempeño de la aplicación ante este escenario de carga alta.
 Es posible que se necesiten optimizaciones dentro de la aplicación para mejorar el rendimiento del sistema bajo prueba y ahorrar un poco en el tema de procesamiento para que necesite menos recursos para su ejecución.
 
-[Video Prueba escenario 1](https://uniandes-miso.slack.com/files/U05BH7XKN4F/F0756F0PH6W/grabacio__n_de_pantalla_2024-05-26_a_la_s__6.10.01_p.m..mov)
+**Video Prueba escenario**
+https://github.com/asmeneses/DroneRacing/assets/142438341/71cb2709-d593-41bc-8ad6-2819f724e79b
+
