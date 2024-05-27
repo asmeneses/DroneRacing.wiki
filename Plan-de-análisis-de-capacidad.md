@@ -127,3 +127,9 @@ Se utilizaron 50 solicitudes para enviar en un lapso de 5 segundos, ya que al au
 
 Donde se evidencia que en promedio el tiempo que se demoro cada request fue de 14.3s, y el porcentaje de solicitudes completadas con éxito fue del 100% en este caso, lo cual es un valor ideal y esto fue gracias también a la escalabilidad que se establecio en las instancias creadas lo que permitio mejorar la disponibilidad y por ende el desempeño de la aplicación ante este escenario de carga alta.
 Para mejorar el tema de tiempos de respuesta es posible que se necesiten optimizaciones dentro de la aplicación en cuanto a la configuración y componentes utilizados.
+
+## Conclusiones
+
+* Del primer escenario, los resultados son positivos en general, pero hay áreas específicas, como las solicitudes lentas y los errores obetenidos, que requieren atención para asegurar un rendimiento óptimo y consistente.
+* Del segundo escenario, aunque no hay errores en las solicitudes, los tiempos de respuesta son bastante altos, lo que indica la necesidad de optimización tanto en el manejo de datos como en la capacidad de las instancias para mejorar la experiencia del usuario y la eficiencia de la aplicación.
+* En ambos casos, aunque hay aspectos positivos en los resultados de las pruebas, hay áreas críticas que requieren atención para mejorar el rendimiento y la confiabilidad del sistema. Abordar los tiempos de respuesta elevados y resolver los errores garantizará una mejor experiencia para los usuarios y una mayor eficiencia en el procesamiento de las solicitudes. La optimización continua y el monitoreo proactivo son esenciales para mantener y mejorar el rendimiento del sistema a lo largo del tiempo.
