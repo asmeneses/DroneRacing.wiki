@@ -108,4 +108,22 @@ Se utilizaron 1000 solicitudes para enviar en un lapso de 100 segundos, ya que a
 Donde se evidencia que en promedio el tiempo que se demoro cada request fue de 422ms, y el porcentaje de solicitudes completadas con éxito fue del 99,7% lo cual es un muy buen valor y esto fue gracias también a la escalabilidad que se estipulo en las instancias creadas de Google Cloud Run lo que permitieron mejorar la disponibilidad y por ende el desempeño de la aplicación ante este escenario de carga alta.
 Es posible que se necesiten optimizaciones dentro de la aplicación para mejorar el rendimiento del sistema bajo prueba y ahorrar un poco en el tema de procesamiento para que necesite menos recursos para su ejecución.
 
-[JMeter Video Test]()
+[JMeter Video Test](https://uniandes-my.sharepoint.com/:v:/g/personal/a_menesess_uniandes_edu_co/Ec7k69G0xB9MiO0-ryLrG-UBov-6JzFdLayXVu6bDPZTGA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=JSo1nH)
+
+el **segundo escenario** para evaluar el desempeño de la aplicación al enviar una cantidad de request de tipo POST para subir nuevas tareas para la conversión de videos, teniendo la configuración de JMeter como se muestra en la siguiente imagen:
+
+![image](https://github.com/asmeneses/DroneRacing/assets/142367201/2d6a2353-c13a-426e-8ebb-51aa24ece819)
+![image](https://github.com/asmeneses/DroneRacing/assets/142367201/ff4c5662-bfd6-48fe-a8d8-69c972e581ca)
+
+Se utilizaron 50 solicitudes para enviar en un lapso de 5 segundos, ya que al aumentar el numero de solicitudes no se alcanzaban a procesar y la mayoría o en muchas ocasiones todas las solicitudes fallaban debido a la sobrecarga de las instancias y empezaba a encolar las solicitudes hasta sobrecargarse y fallar, esta tarea demandaba muchos mas recursos por el proceso que realiza de subir el video al bucket y luego convertirlo al formato esperado, también se aumento la escalabilidad hasta 25 VM con lo cuál pudimos llegar a soportar esta cantidad de request en ese lapso de tiempo.
+
+* La siguiente es una vista de árbol de los resultados obtenidos durante la ejecución de la prueba:
+
+![image](https://github.com/asmeneses/DroneRacing/assets/142367201/d06e38db-3f84-4735-9448-9d4d0fac44d9)
+
+* La siguiente imagen nos muestra en la tabla generada por JMeter el reporte con los principales datos recolectados de la ejecución:
+
+![image](https://github.com/asmeneses/DroneRacing/assets/142367201/b956d2b0-dc13-45c9-a842-62e6a0196015)
+
+Donde se evidencia que en promedio el tiempo que se demoro cada request fue de 14.3s, y el porcentaje de solicitudes completadas con éxito fue del 100% en este caso, lo cual es un valor ideal y esto fue gracias también a la escalabilidad que se establecio en las instancias creadas lo que permitio mejorar la disponibilidad y por ende el desempeño de la aplicación ante este escenario de carga alta.
+Para mejorar el tema de tiempos de respuesta es posible que se necesiten optimizaciones dentro de la aplicación en cuanto a la configuración y componentes utilizados.
